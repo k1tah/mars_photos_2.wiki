@@ -22,7 +22,7 @@
 4. Техническое задание:
 * [Техническое задание](https://disk.yandex.ru/i/SjXTVF9BJM-gcw) 
 5. Диаграмма вариантов использования:
-![image](https://github.com/user-attachments/assets/5a636d2b-b6a9-4992-b461-997486cfe100)
+![image](https://github.com/user-attachments/assets/f5aa2d75-c3a6-4eef-81a7-c757ddcb1ee2)
 6. Спецификация:
 [Cпецификация](https://disk.yandex.ru/d/XjjWyV6GcXdrUw) 
 7. Диаграмма классов
